@@ -1,2 +1,2 @@
 # hello-world
-Hello World assignment for the IT 3038C course.
+Hello, my name is Caitlin and I am making edits to the read me file for my Hello World assigmnent.
